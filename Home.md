@@ -15,3 +15,12 @@ Methods are split into two dimensions:
 
 Each dimension may be accessed on the navigation menu on the right.
 
+## Requests
+* All payloads must be sent as JSON, so make sure to set the content-header correct: `Content-type=application/json`.
+* The language can be set by the optional query-parameter `language`. The default is German. Options:
+    * de
+    * fr
+    * it
+* Example: `curl -X GET http://localhost/api/catalog/chapters?language=fr -H "Content-Type:application/json"`
+
+
