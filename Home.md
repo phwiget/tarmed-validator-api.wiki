@@ -8,5 +8,9 @@ The API can be used by sending standard HTTP-request according to the documentat
 ## Authentication
 The API is non-public and therefore secured. Credentials can be obtained by MedElexis AG.
 
-
+## Methods
+Methods are split into two dimensions:
+* Catalog: a catalog of all kind of items (dignities, chapters, locations etc.)
+* Validation: main method to validate a given combination of inputs
+Each dimension may be accessed on the navigation menu on the right.
 
