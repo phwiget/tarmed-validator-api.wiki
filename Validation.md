@@ -119,7 +119,21 @@ Details regarding the validated service (more information [here](http://www.sume
 * unitFactorTT: double
 * numberAssistants: double
 
+## Amount
+**Properties**
+* mt: double
+* tt: double
+* total: double
 
 
 ## ValidationResponse
+**Properties**
+* status: string -> one of {"success", "failure"}
+* errors: Error[]
+* serviceDetails: ServiceDetails[]
+* amount: Amount
 
+### Example response
+```
+{"status":"success","errors":[],"serviceDetails":[{"anaesthesiaMinutes":0.0,"chargeTT":130.21,"chargeMT":105.22,"code":"08.1510","mechanicCode":"1","description":"Adaptation de lentille de contact, cas simple, un oeil","referenceCode":"","internalFactorMT":1.0,"internalFactorTT":0.0,"taxPointAssistant":0.0,"taxPointTT":130.21,"taxPointMT":105.22,"unitFactorMT":1.0,"unitFactorTT":1.0,"numberAssistants":null}],"amount":{"tt":130.21,"mt":105.22,"total":235.43}}
+```
