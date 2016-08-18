@@ -4,7 +4,7 @@
     * de
     * fr
     * it
-* Example: `curl -X GET http://localhost/api/catalog/chapters?language=fr -H "Content-Type:application/json`
+* Example: `curl -X GET http://localhost/api/catalog/chapters?language=fr -H "Content-Type:application/json"`
 
 # Endpoint
 `api/catalog/{category}?language={language}`
