@@ -17,7 +17,7 @@ Checks for tariffs regarding anaesthesia.
 Checks for additional tariffs to be reimbursed.
 
 ## Endpoint
-`api/expand?language={language}&code={code}&amount={amount}`
+`api/utility/expand?language={language}&code={code}&amount={amount}`
 
 ## Parameters:
 * language: string
@@ -31,7 +31,7 @@ Checks for additional tariffs to be reimbursed.
 Checks for emergency tariffs
 
 ## Endpoint
-`api/emergency-admission?language={language}&minutesMT={minutesMT}&minutesTT={minutesTT}`
+`api/utility/emergency-admission?language={language}&minutesMT={minutesMT}&minutesTT={minutesTT}`
 
 ## Parameters:
 * language: string
@@ -45,7 +45,7 @@ Checks for emergency tariffs
 Checks for emergency tariffs
 
 ## Endpoint
-`api/emergency-inconvenience?language={language}&code={code}`
+`api/utility/emergency-inconvenience?language={language}&code={code}`
 
 ## Parameters:
 * language: string
@@ -59,7 +59,7 @@ Checks for emergency tariffs
 Checks for tariffs with respect to non medical care
 
 ## Endpoint
-`api/non-medical-care?language={language}&minutes={minutes}`
+`api/utility/non-medical-care?language={language}&minutes={minutes}`
 
 ## Parameters:
 * language: string
