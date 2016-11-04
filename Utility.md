@@ -65,5 +65,5 @@ Checks for tariffs with respect to non medical care
 * language: string
 * minutes: double
 * treatmentType: string (optional) ->  one of {"ambulatory", "semiAmbulatory", "stationary"}, default `ambulatory`
-* isOffice: boolean (optional)
+* isOffice: boolean (optional) -> office (PRaxis) yes or no
 * date: DateTime (optional)
