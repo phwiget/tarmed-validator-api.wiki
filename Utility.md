@@ -31,11 +31,39 @@ Checks for additional tariffs to be reimbursed.
 Checks for emergency tariffs
 
 ## Endpoint
-`api/expand/emergency-admission?language={language}&minutesMT={minutesMT}&minutesTT={minutesTT}`
+`api/emergency-admission?language={language}&minutesMT={minutesMT}&minutesTT={minutesTT}`
 
 ## Parameters:
 * language: string
 * minutesMT: double -> minutes spent on MT
 * minutesTT: double -> minutes spent on TT
-* emergencyType: string (optional) ->  one of {"ambulatory", "semiAmbulatory", "stationary"}, default `ambulatory`
+* treatmentType: string (optional) ->  one of {"ambulatory", "semiAmbulatory", "stationary"}, default `ambulatory`
 * admissionType: string (optional) ->  one of {"recognized", "unrecognized"}, default `recognized`
+
+# Emergency inconvenience
+
+Checks for emergency tariffs
+
+## Endpoint
+`api/emergency-inconvenience?language={language}&code={code}`
+
+## Parameters:
+* language: string
+* code: string -> valid Tariff code
+* emergencyType: string (optional) ->  one of {"automatic", "birth", "phone", "visit"}, default `automatic`
+* isHoliday: boolean (optional)
+* date: DateTime (optional)
+
+# Non medical care
+
+Checks for tariffs with respect to non medical care
+
+## Endpoint
+`api/non-medical-care?language={language}&minutes={minutes}`
+
+## Parameters:
+* language: string
+* minutes: double
+* treatmentType: string (optional) ->  one of {"ambulatory", "semiAmbulatory", "stationary"}, default `ambulatory`
+* isOffice: boolean (optional)
+* date: DateTime (optional)
