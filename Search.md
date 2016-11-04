@@ -39,7 +39,7 @@ Search tariffs by short name
 Search slave tariffs
 
 ## Endpoint
-`api/search/slave ?language={language}&query={query}`
+`api/search/slave?language={language}&query={query}`
 
 ## Parameters:
 * language: string
